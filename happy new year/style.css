@@ -1,0 +1,203 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #10002b, #240046, #3c096c, #10002b);
+    color: white;
+    font-family: 'Segoe UI', sans-serif;
+    text-align: center;
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+.container {
+    position: relative;
+    z-index: 2;
+    min-height: 100vh;
+    padding: 45px 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.stars {
+    font-size: 30px;
+    animation: sparkle 1.5s infinite alternate;
+    margin-bottom: 20px;
+}
+
+@keyframes sparkle {
+    from { opacity: 0.4; transform: scale(0.9); }
+    to { opacity: 1; transform: scale(1.1); }
+}
+
+#mainTitle {
+    font-size: clamp(32px, 6vw, 65px);
+    color: #ffdf6c;
+    text-shadow: 0 0 20px #ff9900;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 10px #ff9900; }
+    to { text-shadow: 0 0 35px #ffdf6c, 0 0 60px #ff00aa; }
+}
+
+.subtitle {
+    font-size: 19px;
+    margin: 15px;
+    color: #ffb8e8;
+}
+
+#waiting {
+    margin: 30px 0;
+}
+
+#waiting h2 {
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+#timer {
+    font-size: clamp(24px, 5vw, 42px);
+    color: #ffdf6c;
+    font-weight: bold;
+    text-shadow: 0 0 15px #ff00aa;
+}
+
+#waiting p {
+    margin-top: 18px;
+    color: #ddd;
+}
+
+#finalCountdown {
+    margin: 30px;
+}
+
+#finalCountdown p {
+    font-size: 23px;
+    margin-bottom: 20px;
+    color: #ffdf6c;
+}
+
+#countNumber {
+    font-size: 110px;
+    font-weight: bold;
+    color: #ff4dff;
+    text-shadow: 0 0 35px #ff00ff;
+    animation: zoom 0.8s infinite alternate;
+}
+
+@keyframes zoom {
+    from { transform: scale(0.8); }
+    to { transform: scale(1.2); }
+}
+
+.hidden {
+    display: none !important;
+}
+
+#celebration h2 {
+    font-size: clamp(26px, 5vw, 45px);
+    color: #ffdf6c;
+    animation: glow 1s infinite alternate;
+}
+
+.year {
+    font-size: clamp(75px, 15vw, 130px);
+    color: #ff4dff;
+    text-shadow: 0 0 35px #ff00ff;
+    animation: zoom 1s infinite alternate;
+}
+
+.wish {
+    font-size: 20px;
+    color: #fff;
+    margin: 20px;
+}
+
+.balloons {
+    font-size: clamp(30px, 6vw, 55px);
+    margin: 30px 0;
+    animation: float 2s infinite alternate ease-in-out;
+}
+
+@keyframes float {
+    from { transform: translateY(10px); }
+    to { transform: translateY(-25px); }
+}
+
+button {
+    padding: 15px 25px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(45deg, #ff0080, #7928ca);
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 0 20px #ff00aa;
+    margin: 20px;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 30px #ff00ff;
+}
+
+#secretMessage {
+    background: rgba(255,255,255,0.12);
+    backdrop-filter: blur(12px);
+    border: 2px solid #ff8de1;
+    border-radius: 20px;
+    padding: 25px;
+    max-width: 500px;
+    width: 90%;
+    margin: 20px auto;
+    box-shadow: 0 0 30px #ff00aa;
+    animation: appear 0.6s ease;
+}
+
+@keyframes appear {
+    from { opacity: 0; transform: scale(0.7); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+#secretMessage h2 {
+    color: #ffdf6c;
+    margin-bottom: 15px;
+}
+
+#friendName {
+    color: #8bc243;
+    margin-bottom: 15px;
+    font-size: 27px;
+}
+
+#secretMessage p {
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+footer {
+    margin-top: 40px;
+    color: #996889;
+    font-size: 14px;
+}
+
+#fireworks {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1;
+}
+
